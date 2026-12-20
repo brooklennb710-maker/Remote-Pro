@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Remote Pro</title><link rel="icon" href="icon.ico"><link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+<header>
+<div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="currentColor" stroke="none"/><g transform="rotate(32 18 18)" fill="#171b12" stroke="none"><rect x="12" y="6" width="12" height="24" rx="6"/><circle cx="18" cy="12.5" r="3" fill="#cbfa72"/><path d="M18 20v4" stroke="#cbfa72" stroke-linecap="round" stroke-width="2.5"/></g></svg>Remote <strong>Pro</strong></div>
+<button id="devices" class="pill"><i data-i="tv"></i><span id="deviceName">Add TV</span><i data-i="down"></i></button>
+<button id="phone" class="round" aria-label="Phone remote" title="Phone remote"><i data-i="phone"></i></button>
+<button id="settings" class="round" aria-label="Settings and shortcuts" title="Settings and shortcuts"><i data-i="settings"></i></button>
+</header>
+<main>
+<section class="box remote">
+<div class="line"><h1>Remote</h1>
+<div class="switch"><button id="padBtn" aria-label="Directional pad" title="Directional pad" aria-pressed="true"><i data-i="pad"></i></button><button id="touchBtn" aria-label="Swipe pad" title="Swipe pad" aria-pressed="false"><i data-i="touch"></i></button></div>
+<button data-key="power" class="power round" aria-label="Power" title="Power"><i data-i="power"></i></button></div>
+<div class="middle">
+<div class="rocker"><button data-key="volup" aria-label="Volume up"><i data-i="plus"></i></button><span>VOL</span><button data-key="voldown" aria-label="Volume down"><i data-i="minus"></i></button></div>
+<div id="pad">
+<button data-key="up" aria-label="Up"><i data-i="up"></i></button>
+<button data-key="right" aria-label="Right"><i data-i="right"></i></button>
+<button data-key="down" aria-label="Down"><i data-i="down"></i></button>
+<button data-key="left" aria-label="Left"><i data-i="left"></i></button>
+<button data-key="ok">OK</button>
+</div>
+<button id="touch" hidden><i data-i="touch"></i>Swipe to move<small>Tap to select</small></button>
+<div class="rocker"><button data-key="chup" aria-label="Channel up"><i data-i="up"></i></button><span>CH</span><button data-key="chdown" aria-label="Channel down"><i data-i="down"></i></button></div>
+</div>
+<div class="row keys">
+<button data-key="back"><i data-i="back"></i>Back</button>
+<button data-key="home"><i data-i="home"></i>Home</button>
+<button data-key="mute"><i data-i="mute"></i>Mute</button>
+<button data-key="info"><i data-i="info"></i><span id="infoLabel">Options</span></button>
+</div>
+<div class="row transport">
+<button data-key="rewind" aria-label="Rewind" title="Rewind"><i data-i="rewind"></i></button>
+<button data-key="play" aria-label="Play or pause" title="Play or pause"><i data-i="play"></i></button>
+<button data-key="pause" hidden aria-label="Pause" title="Pause"><i data-i="pause"></i></button>
+<button data-key="forward" aria-label="Fast forward" title="Fast forward"><i data-i="forward"></i></button>
+</div>
+</section>
+<aside>
+<section class="scene box"><div class="line"><div class="eyebrow" id="now">ON SCREEN</div><span id="status"><i data-i="wifi"></i><span>Checking</span></span></div>
+<h2 id="title">Connecting…</h2><div id="detail"></div><progress hidden id="progress"></progress></section>
+<section class="box fav"><div class="line"><h2>Favorites</h2><button id="apps">All apps <i data-i="right"></i></button></div>
+<div id="tiles"></div></section>
+<section class="tools">
+<button id="keyboard"><i data-i="keyboard"></i>Keyboard</button>
+<button id="source"><i data-i="source"></i>Inputs</button>
+<button id="timer"><i data-i="moon"></i><span>Sleep</span></button>
+<button id="more"><i data-i="more"></i>More</button>
+</section>
+</aside>
+</main>
+</div>
+<dialog id="sheet"><div class="line head"><h2 id="heading"></h2><button id="close" class="round" aria-label="Close"><i data-i="close"></i></button></div><div id="content"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
+

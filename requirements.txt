@@ -1,0 +1,14 @@
+aiohttp==3.14.5
+androidtvremote2==0.3.3
+aiowebostv==2.0.3
+samsungtvws==3.0.7
+websocket-client==1.9.2
+zeroconf==0.154.1
+qrcode==8.3.1
+winrt-Windows.Devices.Bluetooth
+winrt-Windows.Devices.Bluetooth.GenericAttributeProfile
+winrt-Windows.Devices.Enumeration
+winrt-Windows.Foundation
+winrt-Windows.Foundation.Collections
+winrt-Windows.Storage.Streams
+
